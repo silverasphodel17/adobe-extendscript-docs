@@ -1,0 +1,5 @@
+.DS_Store
+*.zxp
+*.p12
+node_modules/
+repo/
